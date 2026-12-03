@@ -36,7 +36,7 @@ I am a Professor at [Institute of Computing Technology, Chinese Academy of Scien
 - **AI for trustworthy foundation models and agents in the era of RSI**, with an emphasis on building reliable, faithful, and capable foundation models and agents for scientific research.
 - **Graph intelligence and network mining**, including agent reasoning over complex relational structures, and graph-structured organization of agent memory, as well as anomaly detection in real-world networks.
 
-The featured works are published on IEEE TKDE, ACM TKDD, and proceedings of top-tier conferences such as AAAI, ICLR, ACL, CIKM, WSDM, ECML-PKDD, etc. Some of the publications are recognized as ASP-DAC 2010 **best paper candidate**, ECML-PKDD 2020 **best student DM paper award**.
+The featured works are published on IEEE TKDE, ACM TKDD, and proceedings of top-tier conferences such as AAAI, IJCAI, ICLR, ACL, CIKM, WSDM, ECML-PKDD, etc. Some of the publications are recognized as ASP-DAC 2010 **best paper candidate**, ECML-PKDD 2020 **best student DM paper award**, and **Most Influential IJCAI Papers (2026-03 Version)**.
 
 My educational and visiting experience:
 

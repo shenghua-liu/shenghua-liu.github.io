@@ -1,3 +1,5 @@
 <div class="publications">
-  {% bibliography --group_by none --query @*[selected=true]* %}
+  {% bibliography --group_by none --query @*[key=feng2020specgreedy] %}
+  {% bibliography --group_by none --query @*[key=zhou2019beatgan] %}
+  {% bibliography --group_by none --query @*[selected=true,key!=feng2020specgreedy,key!=zhou2019beatgan] %}
 </div>

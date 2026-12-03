@@ -23,6 +23,42 @@ profiles:
       <strong>Students under supervision</strong>
       </div>
 
+
+  - align: left
+    image:
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Zhijun Lv</strong>, Ph.D. candidate<br>
+      Trustworthy foundation models and RSI, 2026 (senior), 2027.9- <br>
+      </div>
+  - align: left
+    image:
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Lexin Wang</strong>, Master candidate<br>
+      Trustworthy vision LLM, 2026 (senior), 2027.9- <br>
+      </div>
+  - align: left
+    image:
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Sifan Li</strong>, Ph.D. candidate<br>
+      Trustworthy agents and RSI, 2026.9- <br>
+      </div>
+  - align: left
+    image:
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Shanshan Lv</strong>, Master candidate<br>
+      Data Foundation Model and RSI, 2025 (senior), 2026.9- <br>
+      </div>
+  - align: left
+    image:
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Gaofeng Hu</strong>, Master candidate<br>
+      Data Refinement and Trustworthy Foundation Model, 2025 (senior), 2026.9- <br>
+      </div>
   - align: left
     image:
     image_circular: true
@@ -52,12 +88,6 @@ profiles:
   - align: left
     image_circular: true
     more_info: >
-      <div style="text-align:left;"><strong>Tianjie Hou</strong>, Master candidate<br>
-      Graph anomaly detection, 2022 (senior), 2023.9-<br>
-      </div>
-  - align: left
-    image_circular: true
-    more_info: >
       <div style="text-align:left;"><strong>Lingrui Mei</strong>, Ph.D. candidate<br>
       trust-worthy large language models,<br> 
       co-advised Master student (2022) 2023.9-2024.10,<br>
@@ -70,6 +100,12 @@ profiles:
     more_info: >
       <div style="text-align:center;">
       <strong>Alumni</strong>
+      </div>
+  - align: left
+    image_circular: true
+    more_info: >
+      <div style="text-align:left;"><strong>Tianjie Hou</strong>, Master<br>
+      Graph anomaly detection, 2022 (senior), 2023.9-32026.7<br>
       </div>
   - align: left
     image_circular: true

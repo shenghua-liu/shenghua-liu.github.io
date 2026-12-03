@@ -2,8 +2,8 @@
 layout: page
 title: Context Faithfulness
 description: LLMs follow the context knowledge
-img: assets/img/4.jpg
-importance: 1
+img: assets/img/projects/deck.png
+importance: 4
 category: work
 related_publications: true
 ---
