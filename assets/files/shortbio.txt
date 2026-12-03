@@ -5,6 +5,6 @@ visited at the University of California, Los Angeles, hosted by Prof. Lei He,
 and as a scholar at Carnegie Mellon University, hosted by Prof. Christos Faloutsos.
 His current research focuses on two directions: AI for trustworthy foundation
 models and agents, and graph intelligence and network mining.
-Two papers are recognized as Most Influential IJCAI Papers (2026-03 Version).
-Two of about 60 high-quality publications have been recognized as
-``best paper'' award and candidate respectively.
+Two of about 80 publications are recognized as ``best paper'' award and candidate, 
+and two as Most Influential IJCAI Papers
+(2026-03 Version) respectively.
