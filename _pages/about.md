@@ -42,5 +42,5 @@ My educational and visiting experience:
 
 - Ph.D. degree from [Computer Science & Technology Department](http://www.tsinghua.edu.cn/publish/csen), [Tsinghua University](http://www.tsinghua.edu.cn) in 2010, supervised by Prof. **Xianlong Hong**, an honorable professor in electronic design automation (EDA).
 - Visiting Ph.D. student at [electronic engineering department](http://www.ee.ucla.edu), [university of california, los angeles (ucla)](http://www.ucla.edu),
-which was hosted and supervised by Prof. **[Lei He](http://eda.ee.ucla.edu/people/faculty.html)**, 2006-2007, and in consequence I am listed as one of the [Alumni in Academia of Electrical & Computer Engineering, UCLA](http://www.ee.ucla.edu/alumni-in-acedemia/).
+  which was hosted and supervised by Prof. **[Lei He](http://eda.ee.ucla.edu/people/faculty.html)**, 2006-2007, and in consequence I am listed as one of the [Alumni in Academia of Electrical & Computer Engineering, UCLA](http://www.ee.ucla.edu/alumni-in-acedemia/).
 - Research Scholar at [Computer Science Department](http://www.cs.cmu.edu), [Carnegie Mellon University (CMU)](http://www.cmu.edu), which was hosted and supervised by Prof. **[Christos Faloutsos](http://www.cs.cmu.edu/~christos)**, 2016-2017.

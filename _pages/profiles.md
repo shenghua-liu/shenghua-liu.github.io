@@ -23,7 +23,6 @@ profiles:
       <strong>Students under supervision</strong>
       </div>
 
-
   - align: left
     image:
     image_circular: true
