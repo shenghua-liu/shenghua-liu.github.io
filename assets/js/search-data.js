@@ -37,16 +37,17 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/students/";
           },
-        },{id: "books-the-godfather",
-          title: 'The Godfather',
-          description: "",
-          section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
-            },},{id: "news-two-of-our-works-are-accepted-by-acl-main-2025",
+        },{id: "news-two-of-our-works-are-accepted-by-acl-main-2025",
           title: 'Two of our works are accepted by ACL main 2025.',
           description: "",
-          section: "News",},{id: "news-four-of-our-works-are-accepted-by-acl-2026-two-in-the-main-conference-and-two-in-findings-two-papers-are-accepted-by-icml-2026-one-spotlight-two-papers-are-accepted-by-eccv-2026",
-          title: 'Four of our works are accepted by ACL 2026: two in the main...',
+          section: "News",},{id: "news-beatgan-is-selected-as-one-of-the-most-influential-ijcai-papers-2026-03-version",
+          title: 'BeatGAN is selected as one of the Most Influential IJCAI Papers (2026-03 Version)....',
+          description: "",
+          section: "News",},{id: "news-two-papers-are-accepted-by-icml-2026-one-spotlight",
+          title: 'Two papers are accepted by ICML 2026 (one Spotlight).',
+          description: "",
+          section: "News",},{id: "news-skillforge-co-evolving-skills-and-agents-via-dynamic-skill-lifecycles-is-accepted-by-neurips-2026",
+          title: 'SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles is accepted by NeurIPS...',
           description: "",
           section: "News",},{id: "projects-project-2",
           title: 'project 2',
@@ -93,6 +94,21 @@ ninja.data = [{
           description: "Heatmap for point list",
           section: "Projects",handler: () => {
               window.location.href = "/projects/heatmap/";
+            },},{id: "projects-refinex",
+          title: 'RefineX',
+          description: "Refining pre-training data at scale with expert-guided programs",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/refinex/";
+            },},{id: "projects-rubric",
+          title: 'Rubric',
+          description: "Reward and guidance through rubrics for multi-domain reasoning",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/rubric/";
+            },},{id: "projects-skillforge",
+          title: 'SkillForge',
+          description: "Co-evolving skills and agents via dynamic skill lifecycles",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/skillforge/";
             },},{
         id: 'social-email',
         title: 'email',
